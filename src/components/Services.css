@@ -1,0 +1,79 @@
+.services-section {
+    padding: 8rem 5%;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.services-header {
+    margin-bottom: 4rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.services-header h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.services-header .line {
+    height: 1px;
+    background-color: #333;
+    width: 100%;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    padding: 2rem 0;
+    border-bottom: 1px solid #222;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.service-item:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding-left: 1rem;
+}
+
+.service-item:hover .service-name {
+    color: var(--accent-color);
+}
+
+.service-item:hover .service-arrow {
+    transform: translateX(10px);
+    color: var(--accent-color);
+}
+
+.service-number {
+    font-size: 1rem;
+    color: var(--secondary-color);
+    margin-right: 2rem;
+    font-weight: 300;
+}
+
+.service-name {
+    font-size: 2.5rem;
+    font-weight: 400;
+    flex-grow: 1;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.service-arrow {
+    font-size: 2rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .service-name {
+        font-size: 1.5rem;
+    }
+}

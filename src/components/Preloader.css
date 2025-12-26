@@ -1,0 +1,28 @@
+.preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    z-index: 10000;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding: 2rem 5%;
+    color: white;
+}
+
+.counter {
+    font-size: 10vw;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.preloader-text {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--secondary-color);
+    margin-bottom: 2rem;
+}
